@@ -8,4 +8,4 @@ https://forum.kodi.tv/showthread.php?tid=353278&pid=2681560#pid2681560
 
 The unofficial version currently includes; 
 - Additional viewtypes (WideList, Wall, InfoWall, etc.)
-- Override view (Settings - Advanced - Enable setup
+- Override view (Settings - Advanced - Enable setup-wizard)
