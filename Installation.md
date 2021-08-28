@@ -1,3 +1,14 @@
+## ZIP File Variants
+
+* plugin.video.youtube-`$VERSION`+matrix.1.zip
+    * Kodi Matrix (19) or higher
+* plugin.video.youtube-`$VERSION`.zip
+    * Kodi Isengard (15) to Leia (18)
+* plugin.video.youtube-unofficial-`$VERSION`+matrix.1.zip
+    * [Unofficial](https://github.com/anxdpanic/plugin.video.youtube/wiki/FAQ#difference-between-the-official-and-unofficial-versions) version for Kodi Matrix (19) or higher
+* plugin.video.youtube-unofficial-`$VERSION`.zip
+    * [Unofficial](https://github.com/anxdpanic/plugin.video.youtube/wiki/FAQ#difference-between-the-official-and-unofficial-versions) version for Kodi Isengard (15) to Leia (18) 
+
 ## Repositories
 All of the repositories are available from http://panicked.xyz/repositories/ <br/>
 
