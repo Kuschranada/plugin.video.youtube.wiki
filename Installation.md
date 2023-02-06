@@ -16,7 +16,7 @@ All of the repositories are available from https://download.osmc.tv/dev/anxdpani
     * Download the repository you want individually and [install from zip](https://kodi.wiki/view/Add-on_manager#How_to_install_from_a_ZIP_file)
 
 * Option 2
-    * Add `http://panicked.xyz/repositories/` as a source using Kodi's [file manager](https://kodi.wiki/view/File_manager), then [install the repository](https://kodi.wiki/view/HOW-TO:Install_add-ons_from_zip_files) from the source that was created.
+    * Add `https://download.osmc.tv/dev/anxdpanic/repositories/` as a source using Kodi's [file manager](https://kodi.wiki/view/File_manager), then [install the repository](https://kodi.wiki/view/HOW-TO:Install_add-ons_from_zip_files) from the source that was created.
 
 
 ## Stable Versions
