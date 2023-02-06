@@ -10,7 +10,7 @@
     * [Unofficial](https://github.com/anxdpanic/plugin.video.youtube/wiki/FAQ#difference-between-the-official-and-unofficial-versions) version for Kodi Isengard (15) to Leia (18) 
 
 ## Repositories
-All of the repositories are available from http://panicked.xyz/repositories/ <br/>
+All of the repositories are available from https://download.osmc.tv/dev/anxdpanic/repositories/ <br/>
 
 * Option 1
     * Download the repository you want individually and [install from zip](https://kodi.wiki/view/Add-on_manager#How_to_install_from_a_ZIP_file)
@@ -25,12 +25,12 @@ All of the repositories are available from http://panicked.xyz/repositories/ <br
 - Available from Kodi's official add-on repository
 
 **Unofficial** ([HOW-TO: Install](https://kodi.wiki/view/Add-on_manager#How_to_install_from_a_ZIP_file)) ([FAQ](https://github.com/jdf76/plugin.video.youtube/wiki/FAQ#difference-between-the-official-and-unofficial-versions))
-- [Repositories](http://panicked.xyz/repositories/)
-- [Repositories (Kodi 19)](http://panicked.xyz/repositories/matrix/)
+- [Repositories](https://download.osmc.tv/dev/anxdpanic/repositories/)
+- [Repositories (Kodi 19)](https://download.osmc.tv/dev/anxdpanic/repositories/)
 
 ## In Development Versions
 
 **Repository zip files** ([HOW-TO: Install](https://kodi.wiki/view/Add-on_manager#How_to_install_from_a_ZIP_file))
-- [Repository](http://panicked.xyz/repositories/)
-- [Repositories (Kodi 19)](http://panicked.xyz/repositories/matrix/)
+- [Repository](https://download.osmc.tv/dev/anxdpanic/repositories/)
+- [Repositories (Kodi 19)](https://download.osmc.tv/dev/anxdpanic/repositories/)
 
