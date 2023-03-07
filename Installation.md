@@ -1,13 +1,9 @@
 ## ZIP File Variants
 
-* plugin.video.youtube-`$VERSION`+matrix.1.zip
-    * Kodi Matrix (19) or higher
 * plugin.video.youtube-`$VERSION`.zip
-    * Kodi Isengard (15) to Leia (18)
-* plugin.video.youtube-unofficial-`$VERSION`+matrix.1.zip
-    * [Unofficial](https://github.com/anxdpanic/plugin.video.youtube/wiki/FAQ#difference-between-the-official-and-unofficial-versions) version for Kodi Matrix (19) or higher
+    * Kodi Nexus (20)
 * plugin.video.youtube-unofficial-`$VERSION`.zip
-    * [Unofficial](https://github.com/anxdpanic/plugin.video.youtube/wiki/FAQ#difference-between-the-official-and-unofficial-versions) version for Kodi Isengard (15) to Leia (18) 
+    * [Unofficial](https://github.com/anxdpanic/plugin.video.youtube/wiki/FAQ#difference-between-the-official-and-unofficial-versions) version for Kodi Nexus (20) 
 
 ## Repositories
 All of the repositories are available from https://download.osmc.tv/dev/anxdpanic/repositories/ <br/>
@@ -24,13 +20,11 @@ All of the repositories are available from https://download.osmc.tv/dev/anxdpani
 **Official** ([HOW-TO: Install](https://kodi.wiki/view/Add-on_manager))
 - Available from Kodi's official add-on repository
 
-**Unofficial** ([HOW-TO: Install](https://kodi.wiki/view/Add-on_manager#How_to_install_from_a_ZIP_file)) ([FAQ](https://github.com/jdf76/plugin.video.youtube/wiki/FAQ#difference-between-the-official-and-unofficial-versions))
+**Unofficial** ([HOW-TO: Install](https://kodi.wiki/view/Add-on_manager#How_to_install_from_a_ZIP_file)) ([FAQ](https://github.com/anxdpanic/plugin.video.youtube/wiki/FAQ#difference-between-the-official-and-unofficial-versions))
 - [Repositories](https://download.osmc.tv/dev/anxdpanic/repositories/)
-- [Repositories (Kodi 19)](https://download.osmc.tv/dev/anxdpanic/repositories/)
 
 ## In Development Versions
 
 **Repository zip files** ([HOW-TO: Install](https://kodi.wiki/view/Add-on_manager#How_to_install_from_a_ZIP_file))
-- [Repository](https://download.osmc.tv/dev/anxdpanic/repositories/)
-- [Repositories (Kodi 19)](https://download.osmc.tv/dev/anxdpanic/repositories/)
+- [Repositories](https://download.osmc.tv/dev/anxdpanic/repositories/)
 
