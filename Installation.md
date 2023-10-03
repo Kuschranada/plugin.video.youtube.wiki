@@ -1,9 +1,14 @@
 ## ZIP File Variants
+ZIP files for the latest release are available from https://github.com/anxdpanic/plugin.video.youtube/releases/latest
 
-* plugin.video.youtube-`$VERSION`.zip
-    * Kodi Nexus (20)
-* plugin.video.youtube-unofficial-`$VERSION`.zip
-    * [Unofficial](https://github.com/anxdpanic/plugin.video.youtube/wiki/FAQ#difference-between-the-official-and-unofficial-versions) version for Kodi Nexus (20) 
+* Kodi 20+ (Kodi Nexus and newer)
+    * plugin.video.youtube-`$VERSION`.zip - [Official version](https://github.com/anxdpanic/plugin.video.youtube/wiki/FAQ#difference-between-the-official-and-unofficial-versions)
+    * plugin.video.youtube-`$VERSION`.unofficial.1.zip - [Unofficial version](https://github.com/anxdpanic/plugin.video.youtube/wiki/FAQ#difference-between-the-official-and-unofficial-versions)
+
+* Kodi 19 (Kodi Matrix)
+    * plugin.video.youtube-`$VERSION`.matrix.1.zip - [Official version](https://github.com/anxdpanic/plugin.video.youtube/wiki/FAQ#difference-between-the-official-and-unofficial-versions)
+    * plugin.video.youtube-`$VERSION`.matrix.unofficial.1.zip - [Unofficial version](https://github.com/anxdpanic/plugin.video.youtube/wiki/FAQ#difference-between-the-official-and-unofficial-versions)
+
 
 ## Repositories
 All of the repositories are available from https://download.osmc.tv/dev/anxdpanic/repositories/ <br/>
