@@ -4,10 +4,7 @@ This page outlines how to create your own set of API keys for use with the YouTu
 
 1. Sign in at https://console.developers.google.com/
 
-2. See the video below<br/>
 **NOTE:** `youtube.com/activate` and `google.com/device` go to the same place.
-
-    [![Add-on API Configuration](https://i.ytimg.com/vi/4iFaY8IpTeI/hqdefault.jpg)](https://www.youtube.com/watch?v=4iFaY8IpTeI "Add-on API Configuration")
 
 ## Configure the Add-on
 
