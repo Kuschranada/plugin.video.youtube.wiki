@@ -25,7 +25,7 @@ Configure the add-on:
 - `Settings -> API -> API Secret` = BLANK/EMPTY
 
 Enable the api configuration page, to enable this go to the `Settings - API` and enable `Enable API configuration page`<br/><br/>
-You should then be able to update your keys by visiting `http://<IP of Kodi device>:<port>/api`<br/>
+You should then be able to update your keys by visiting `http://<IP of Kodi device>:<port>/youtube/api`<br/>
 The port used is `Settings - HTTP Server - Port` which by default is `50152`<br/><br/>
 You can bookmark the results page for quick updates in the future. Be sure to disable this feature after use.
 
