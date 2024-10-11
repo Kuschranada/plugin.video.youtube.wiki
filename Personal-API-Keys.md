@@ -3,8 +3,25 @@
 This page outlines how to create your own set of API keys for use with the YouTube add-on.
 
 1. Sign in at https://console.developers.google.com/
-
-**NOTE:** `youtube.com/activate` and `google.com/device` go to the same place.
+2. Create a project if not exists.
+3. Search for "APIs and Services" in the top, middle seach bar.
+4. Activate the "Youtube data API v3"
+    - Click in the left menue at "**Library**" and us the search bar to search for "**Youtube**".
+    - Select the "**Youtube data API v3**" API and click at the "enable" button.
+5. Create a API key
+    - In the left menue click at "**Credentials**" then "**+ Create Credentials**" and select "**API key**".
+      Your new key appear in the "**API keys**" section. 
+    - At the right side choose the three dots for "Actions" and choose "**Edit API key**".
+    - In section "**API restrictions**" select "**Restrict key**" and choose the "**Youtube data API v3**" API, press "**SAVE**"
+6. Create a OAuth Client ID
+    - In the left menue click at "**Credentials**" then "**+ Create Credentials**" and select "**OAuth client ID**"
+    - for "**Applicatoin type**" select "**TVs and limited input devices**"
+    - for "name", name it like you want!
+7. Setup a "OAuth consent screen"
+    - It could be possible that this is autmatically done during the cration of the OAuth Client ID, if not ...
+    - In the left menue click at "**OAuth consent screen**" and create a new one.
+    - Fill out the form, all fields with an \* are mandatory. In general you can add dummy values.
+    - It is **important** to activete this consent screen. For this click at the "**PUBLISH APP**" button and confirm the dialog window.
 
 ## Configure the Add-on
 
@@ -12,14 +29,12 @@ The final step is to add your keys to the YouTube add-on, this can be done using
 
 ##### Method 1
 Configure the add-on:
-- `Settings -> API -> Enable personal API keys` = ENABLED
 - `Settings -> API -> API Key` = API KEY HERE
 - `Settings -> API -> API Id` = CLIENT ID HERE
 - `Settings -> API -> API Secret` = CLIENT SECRET HERE
 
 ##### Method 2
 Configure the add-on:
-- `Settings -> API -> Enable personal API keys` = ENABLED
 - `Settings -> API -> API Key` = BLANK/EMPTY
 - `Settings -> API -> API Id` = BLANK/EMPTY
 - `Settings -> API -> API Secret` = BLANK/EMPTY
@@ -31,7 +46,6 @@ You can bookmark the results page for quick updates in the future. Be sure to di
 
 ##### Method 3
 Configure the add-on:
-- `Settings -> API -> Enable personal API keys` = ENABLED
 - `Settings -> API -> API Key` = BLANK/EMPTY
 - `Settings -> API -> API Id` = BLANK/EMPTY
 - `Settings -> API -> API Secret` = BLANK/EMPTY
